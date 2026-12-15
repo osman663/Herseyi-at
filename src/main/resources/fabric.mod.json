@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "hepsiniat",
+  "version": "${version}",
+  "name": "Hepsini At",
+  "description": "Envanterde, /pv ve Ender Chest ekranlarinda hizli al / koy / at butonlari.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["hepsiniat.HepsiniAtClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.14.0",
+    "minecraft": "1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
